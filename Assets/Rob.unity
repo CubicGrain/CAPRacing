@@ -5907,7 +5907,7 @@ MeshCollider:
   m_Mesh: {fileID: 712288437}
 --- !u!33 &1949748126
 MeshFilter:
-  m_ObjectHideFlags: 0
+  m_ObjectHideFlags: 10
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
@@ -6363,7 +6363,7 @@ MeshCollider:
   m_Mesh: {fileID: 1064342370}
 --- !u!33 &2102975872
 MeshFilter:
-  m_ObjectHideFlags: 0
+  m_ObjectHideFlags: 10
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
