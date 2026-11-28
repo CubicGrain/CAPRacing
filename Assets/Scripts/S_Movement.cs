@@ -9,6 +9,8 @@ public class S_Movement : MonoBehaviour
     public Transform visualBody;
     public float rotationSpeed = 0.5f;
     public float rotationAmount = 0f;
+    public float maxForwardsSpeed = 20f;
+    public float maxSidewaysSpeed = 10f;
 
     void Start()
     {  
@@ -21,6 +23,7 @@ public class S_Movement : MonoBehaviour
         body.AddForce(transform.forward * (moveVector.y * speedModifier));
         body.AddForce(transform.right * (moveVector.x * speedModifier));
 
+        body.linearVelocity = new Vector3(Mathf.Clamp(body.linearVelocity.x, -maxSidewaysSpeed, maxSidewaysSpeed), body.linearVelocity.y, Mathf.Clamp(body.linearVelocity.z, -maxForwardsSpeed, maxForwardsSpeed));
 
         // Rotating the visual body
         if (moveVector.x == 0)
@@ -47,7 +50,6 @@ public class S_Movement : MonoBehaviour
                     visualBody.rotation = new Quaternion(visualBody.rotation.x, 0, visualBody.rotation.z, visualBody.rotation.w);
                 }
             }
-            
         }
         else
         {
@@ -66,7 +68,8 @@ public class S_Movement : MonoBehaviour
         }
 
         // Keep the body on top of the car
-        visualBody.position = transform.position;
+        visualBody.position = transform.position + new Vector3(0,-0.38f,0);
+        visualBody.rotation = new Quaternion(transform.rotation.x, visualBody.rotation.y, transform.rotation.z, transform.rotation.w);
     }
 
     public void OnMovement(InputValue value)
