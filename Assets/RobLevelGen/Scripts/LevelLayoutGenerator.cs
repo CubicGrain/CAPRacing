@@ -26,15 +26,6 @@ public class LevelLayoutGenerator : MonoBehaviour
         TriggerExit.OnChunkExited -= PickAndSpawnChunk;
     }
 
-
-    void Update()
-    {
-        if ( Input.GetKeyDown(KeyCode.N))
-        {
-            PickAndSpawnChunk();
-        }
-    }
-
     void Start()
     {
         previousChunk = firstChunk;
@@ -96,7 +87,7 @@ public class LevelLayoutGenerator : MonoBehaviour
     {
         LevelChunkData chunkToSpawn = PickNextChunk();
 
-        GameObject objectFromChunk = chunksToSpawn.levelChunks[Random.Range(0, chunkToSpawn.levelChunk.Length)];
+        GameObject objectFromChunk = chunkToSpawn.levelChunk[Random.Range(0, chunkToSpawn.levelChunk.Length)];
         previousChunk = chunkToSpawn;
         Instantiate(objectFromChunk, spawnPosition + spawnOrigin, Quaternion.identity);
 

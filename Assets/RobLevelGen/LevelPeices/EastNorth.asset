@@ -13,6 +13,7 @@ MonoBehaviour:
   m_Name: EastNorth
   m_EditorClassIdentifier: Assembly-CSharp::LevelChunkData
   chunkSize: {x: 10, y: 10}
-  levelChunk: []
+  levelChunk:
+  - {fileID: 0}
   entryDirection: 1
   exitDirection: 0
