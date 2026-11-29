@@ -11,6 +11,7 @@ public class S_Movement : MonoBehaviour
     public float rotationAmount = 0f;
     public float maxForwardsSpeed = 20f;
     public float maxSidewaysSpeed = 10f;
+    public float meshYOffset = 0.9f;
 
     void Start()
     {  
@@ -68,7 +69,7 @@ public class S_Movement : MonoBehaviour
         }
 
         // Keep the body on top of the car
-        visualBody.position = transform.position + new Vector3(0,-0.38f,0);
+        visualBody.position = transform.position + new Vector3(0,meshYOffset,0);
         visualBody.rotation = new Quaternion(transform.rotation.x, visualBody.rotation.y, transform.rotation.z, transform.rotation.w);
     }
 
