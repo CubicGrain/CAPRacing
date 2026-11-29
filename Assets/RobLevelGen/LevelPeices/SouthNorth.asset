@@ -24,5 +24,7 @@ MonoBehaviour:
   - {fileID: 908582499994380659, guid: 3b355dfb4ffbc2f4b9cdd0ad043c7828, type: 3}
   - {fileID: 908582499994380659, guid: ae7d40b3ffde52b4bb3fc41e0c34cfa3, type: 3}
   - {fileID: 908582499994380659, guid: 04e2133a3c1fe704fa1c1a5be4825033, type: 3}
+  - {fileID: 908582499994380659, guid: a1d53962be992094293a8a8e4c332bbb, type: 3}
+  - {fileID: 908582499994380659, guid: 959ba22960bd40048ace10efe46ffd9b, type: 3}
   entryDirection: 2
   exitDirection: 0
