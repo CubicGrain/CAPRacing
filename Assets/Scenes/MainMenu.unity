@@ -1993,7 +1993,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: -7, y: -40}
+  m_AnchoredPosition: {x: -25.31, y: -40}
   m_SizeDelta: {x: 483.719, y: 379.098}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1636273210
@@ -2033,7 +2033,7 @@ MonoBehaviour:
     <b>Matthew</b>
 
     Head
-    Developmer
+    Developmer, Scapegoat
 
 
     <b>Rob</b>
