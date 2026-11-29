@@ -4,7 +4,8 @@ using UnityEngine.InputSystem;
 public class S_Movement : MonoBehaviour
 {
     public Vector2 moveVector;
-    public int speedModifier = 2;
+    private int speedModifier;
+    public int originalSpeedModifier = 2;
     private Rigidbody body;
     public Transform visualBody;
     public float rotationSpeed = 0.5f;
@@ -12,14 +13,24 @@ public class S_Movement : MonoBehaviour
     public float maxForwardsSpeed = 20f;
     public float maxSidewaysSpeed = 10f;
     public float meshYOffset = 0.9f;
+    public float groundDistance = 0.8f;
 
     void Start()
     {  
         body = GetComponent<Rigidbody>();
+        speedModifier = originalSpeedModifier;
     }
 
     void Update()
     {
+        if(GroundCheck())
+        {
+            speedModifier = originalSpeedModifier;
+        }
+        else
+        {
+            speedModifier = originalSpeedModifier / 2;
+        }
         // Directional movement
         body.AddForce(transform.forward * (moveVector.y * speedModifier));
         body.AddForce(transform.right * (moveVector.x * speedModifier));
@@ -78,5 +89,25 @@ public class S_Movement : MonoBehaviour
         moveVector = value.Get<Vector2>();
         // Y is forward/back
         // X is right/left
+    }
+
+    private bool GroundCheck()
+    {
+        RaycastHit hit;
+        if (Physics.Raycast(transform.position, transform.TransformDirection(Vector3.down), out hit, Mathf.Infinity))
+        {
+            if (hit.distance < groundDistance)
+            {
+                return true;
+            }
+            else
+            {
+                return false;
+            }
+        }
+        else
+        {
+            return false;
+        }
     }
 }

@@ -966,13 +966,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::S_Movement
   moveVector: {x: 0, y: 0}
-  speedModifier: 2
+  originalSpeedModifier: 2
   visualBody: {fileID: 2107385839}
   rotationSpeed: 0.5
   rotationAmount: 0
   maxForwardsSpeed: 20
   maxSidewaysSpeed: 10
   meshYOffset: 0.9
+  groundDistance: 0.8
 --- !u!54 &674511760
 Rigidbody:
   m_ObjectHideFlags: 0
