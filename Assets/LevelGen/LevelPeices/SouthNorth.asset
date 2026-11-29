@@ -1,0 +1,30 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 17fe5d23ee60c6a47afe97a134d5067f, type: 3}
+  m_Name: SouthNorth
+  m_EditorClassIdentifier: Assembly-CSharp::LevelChunkData
+  chunkSize: {x: 10, y: 20}
+  levelChunk:
+  - {fileID: 908582499994380659, guid: 209bba4e2379ca245b459a6ad6be298a, type: 3}
+  - {fileID: 908582499994380659, guid: 8989080bd8be53a4b89de461017c8391, type: 3}
+  - {fileID: 908582499994380659, guid: 91393ba41069e5a489d4c15a6f98f936, type: 3}
+  - {fileID: 908582499994380659, guid: a1d53962be992094293a8a8e4c332bbb, type: 3}
+  - {fileID: 908582499994380659, guid: 959ba22960bd40048ace10efe46ffd9b, type: 3}
+  - {fileID: 908582499994380659, guid: ae7d40b3ffde52b4bb3fc41e0c34cfa3, type: 3}
+  - {fileID: 908582499994380659, guid: e5be56f6d5fb594469c4adb804784646, type: 3}
+  - {fileID: 908582499994380659, guid: 04e2133a3c1fe704fa1c1a5be4825033, type: 3}
+  - {fileID: 908582499994380659, guid: 1f8d6fd85ee415748a2818bb33906981, type: 3}
+  - {fileID: 908582499994380659, guid: f96d6dda5d934174e879ca13ef21f4cd, type: 3}
+  - {fileID: 908582499994380659, guid: e379c064aaf381840ae1f21a45900f48, type: 3}
+  - {fileID: 908582499994380659, guid: 3b355dfb4ffbc2f4b9cdd0ad043c7828, type: 3}
+  entryDirection: 2
+  exitDirection: 0
